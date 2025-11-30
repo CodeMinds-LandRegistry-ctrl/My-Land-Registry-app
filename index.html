@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Blockchain Land Registry</title>
+    <link rel="stylesheet" href="index.css">
+ 
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🛡️ Blockchain Land Ownership Registry</h1>
+    <button id="connectBtn" >Connect Metamask</button>
+    <p id="walletAddress"></p>
+</header>
+
+<div class="container">
+
+    <!-- REGISTER LAND -->
+    <div class="card">
+        <h2>Register New Land</h2>
+        <form id="registerForm">
+            <label>Land ID</label>
+            <input type="text" id="landId" placeholder="Enter Land ID">
+
+            <label>Location / Survey No</label>
+            <input type="text" id="location" placeholder="Village, Plot No, Survey ID">
+
+            <label>Document Hash</label>
+            <input type="text" id="docHash" placeholder="IPFS / File Hash">
+
+            <button id="registerForm">Register Land</button>
+        </form>
+    </div>
+
+    <!-- TRANSFER LAND -->
+    <div class="card">
+        <h2>Transfer Ownership</h2>
+        <form id="transferForm">
+            <label>Land ID</label>
+            <input type="text" id="transferLandId" placeholder="Enter Land ID">
+
+            <label>New Owner Wallet Address</label>
+            <input type="text" id="newOwner" placeholder="0xABC...">
+
+            <button id="transferForm">Transfer Ownership</button>
+        </form>
+    </div>
+
+    <!-- GET LAND DETAILS -->
+    <div class="card">
+        <h2>Check Land Records</h2>
+
+        <label>Search by Land ID</label>
+        <input type="text" id="searchLandId" placeholder="Enter Land ID">
+        <button id="getLandBtn">Get Details</button>
+
+        <pre id="landDetails"></pre>
+    </div>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
+

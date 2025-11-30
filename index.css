@@ -1,0 +1,101 @@
+/* body {
+font-family: Arial;
+max-width: 700px;
+margin: auto;
+padding: 20px;
+}
+
+input {
+width: 300px;
+padding: 8px;
+margin: 4px;
+}
+
+button {
+padding: 10px 20px;
+background: #333;
+color: white;
+border: none;
+cursor: pointer;
+} */
+
+/* GENERAL PAGE STYLE */
+body {
+font-family: Arial, sans-serif;
+background: #f1f4f9;
+margin: 0;
+}
+
+/* HEADER */
+header {
+background: #2b4c7e;
+padding: 20px;
+color: white;
+text-align: center;
+}
+
+#connectBtn {
+background: #ffaa00;
+padding: 10px 20px;
+border: none;
+cursor: pointer;
+margin-top: 10px;
+font-weight: bold;
+border-radius: 6px;
+}
+#connectBtn:hover {
+background: #ff9800;
+}
+
+.container {
+width: 80%;
+margin: auto;
+margin-top: 30px;
+}
+
+/* CARD STYLING */
+.card {
+background: white;
+padding: 25px;
+margin-bottom: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* FORM LABEL */
+label {
+font-weight: bold;
+}
+
+/* INPUTS */
+input {
+width: 95%;
+padding: 10px;
+margin: 8px 0 15px 0;
+border-radius: 5px;
+border: 1px solid #bbb;
+}
+
+/* BUTTONS */
+button {
+padding: 10px 20px;
+background: #2b4c7e;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 6px;
+font-size: 15px;
+}
+button:hover {
+background: #1e355a;
+}
+
+/* OUTPUT BOX */
+#landDetails {
+background: #222;
+color: #0f0;
+padding: 15px;
+min-height: 50px;
+border-radius: 6px;
+}
+
